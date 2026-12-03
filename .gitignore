@@ -59,3 +59,6 @@ src/*.dll
 
 # macOS
 .DS_Store
+
+# RStudio project file
+*.Rproj
