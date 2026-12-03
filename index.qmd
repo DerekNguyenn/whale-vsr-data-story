@@ -1,0 +1,17 @@
+---
+title: "Slowing for Whales"
+subtitle: "Data story draft"
+author: "Derek Nguyen"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(tidyverse)
+```
+
+## Introduction
+
+Placeholder text.

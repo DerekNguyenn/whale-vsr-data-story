@@ -40,8 +40,7 @@ vignettes/*.pdf
 .Renviron
 .env
 
-# pkgdown site
-docs/
+# Quarto renders the site into docs/ for GitHub Pages, so docs/ is tracked
 
 # translation temp files
 po/*~
@@ -53,3 +52,10 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Quarto
+/.quarto/
+*_files/
+
+# macOS
+.DS_Store
