@@ -228,3 +228,14 @@ ggplotly(size_plot, tooltip = "text") |>
 ```
 
 Ships over 300 meters, about three football fields long and mostly container ships and car carriers, show the sharpest switch. In season, [18 of 29]{.in} of their trips were slow (62%). Off season, only [1 of 17]{.off} was. This matters, as the largest ships are the most dangerous in a strike (Garrison et al., 2025). Both years were combined, since splitting them would leave only 5 or 17 trips per bar.
+
+## Analysis
+
+| In favor of... |   |
+|----|----|
+| **PMSA** | Ships respond to the request. More of them slowed in season in 2023 than in 2019, and they slowed to the requested number. |
+| **Morten et al** | Cooperation is still falling short. About 7 in 10 ships slowed in 2023, below the 80–95% researchers estimate whales need. About 1 in 3 did not. |
+
+Ships were predicted to slow down year-round because of fuel costs and new international efficiency rules that took effect in 2023. However, they didn't. Off-season speeds barely changed (13.8 to 13.0 knots on average), so the slowing measured happened in the season.
+
+The slowing lines up with the season, but the current data can't say *why* cooperation rose between 2019 and 2023. Program outreach and incentives, changes in which companies enrolled, or simply which ships happened to pass on these eight days could all play a part.
