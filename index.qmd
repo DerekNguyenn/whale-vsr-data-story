@@ -33,6 +33,15 @@ Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked
 
 ## Methodology
 
+Large ships carry a tracking beacon called **AIS** that broadcasts their position and speed every few seconds, similar to sharing your phone's location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).
+
+### Constraints
+
+- **8 weekdays:** two in March (off season) and two in August (in season), in both 2019 and 2023.
+- **One stretch of the lanes:** the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.
+- **Large ships only:** cargo ships, tankers and cruise ships longer than 108 meters.
+- **108 trips:** a trip is one ship's pass through the lanes on one day. It counts as **slow** if its average speed was 10 knots or less.
+
 ```{r}
 ais_channel <- read_csv("ais_sb_channel.csv")
 
