@@ -129,7 +129,7 @@ ggplotly(map_plot, tooltip = "text") |>
 
 The map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south.
 
-## Finding 1
+## Finding 1: More ships slow down in season
 
 ```{r}
 share_summary <- ais_transits |>
@@ -175,7 +175,7 @@ The gap between the season and the rest of the year widened from about 19 points
 
 My 2019 result lines up with Morten et al.'s finding of under-50% cooperation that year, although they measured the share of *distance* at 10 knots or less, not whole trips, so [the numbers aren't directly comparable]{.underline}.
 
-## Finding 2
+## Finding 2: Ships aim for the requested speed
 
 ```{r}
 #| label: plot-dots
