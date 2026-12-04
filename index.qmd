@@ -201,10 +201,11 @@ ggplotly(dots_plot, tooltip = "text") |>
 
 In 2023, in-season ships slowed down to around 10 knots. The typical (median) in-season trip was 9.6 knots, and nearly every ship was within about 1 knot of 10. Before in 2019, in-season speeds were much more spread out, from about 8 to 20 knots. Off season, in both years, most ships cruised at 11 to 19 knots.
 
-## Finding 3
+## Finding 3: The biggest ships show the sharpest switch
 
 ```{r}
 #| label: plot-size
+#| fig-cap: "Share of trips at 10 knots or less, by ship length and season, with 2019 and 2023 combined. Hover for the number of trips behind each bar."
 size_summary <- ais_transits |>
   group_by(length_class, season) |>
   summarise(
