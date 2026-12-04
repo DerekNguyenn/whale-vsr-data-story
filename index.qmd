@@ -25,7 +25,7 @@ custom_theme <- theme_minimal() +
 
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
 
-Due to the maneuverability (or lack thereof) of both whales and ships, neither cannot reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can't swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, **speed** is the primary controlling factor.
+Due to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can't swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, **speed** is the primary controlling factor.
 
 ## Voluntary Speed Reduction
 
@@ -100,6 +100,10 @@ share_plot <- ggplot(share_summary,
   custom_theme
 
 ggplotly(share_plot, tooltip = "text") |>
+  # tooltip for shaded region
+  style(name = "80-95%: the share of ships researchers say 
+        must slow to protect whales",
+        traces = 3) |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
 
