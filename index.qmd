@@ -23,7 +23,13 @@ custom_theme <- theme_minimal() +
 
 ## Introduction
 
-Placeholder text.
+Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
+
+Due to the maneuverability (or lack thereof) of both whales and ships, neither cannot reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can't swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, **speed** is the primary controlling factor.
+
+## Voluntary Speed Reduction
+
+Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph)** in whale zones off California during whale season.
 
 ## Code drafts
 
@@ -115,5 +121,29 @@ dots_plot <- ggplot(ais_transits,
   custom_theme
 
 ggplotly(dots_plot, tooltip = "text") |>
+  layout(legend = list(orientation = "h", x = 0, y = 1.15))
+```
+
+### Finding 3
+
+```{r}
+size_summary <- ais_transits |>
+  group_by(length_class, season) |>
+  summarise(
+    trips = n(),
+    slow_trips = sum(slow),
+    share_slow = mean(slow)
+  ) |>
+  ungroup()
+
+size_plot <- ggplot(size_summary,
+                    aes(x = length_class, y = share_slow, fill = season)) +
+  geom_col(position = "dodge", width = 0.7) +
+  scale_fill_manual(values = c("In season" = in_color, "Off season" = off_color)) +
+  scale_y_continuous(limits = c(0, 1), labels = scales::percent) +
+  labs(x = "Ship length", y = "Share of trips", fill = NULL) +
+  custom_theme
+
+ggplotly(size_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
