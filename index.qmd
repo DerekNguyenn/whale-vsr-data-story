@@ -78,6 +78,32 @@ ais_transits <- ais_clean |>
   )
 ```
 
+```{r}
+set.seed(200)
+map_points <- ais_clean |>
+  slice_sample(n = 5000) |>
+  mutate(speed_group = if_else(sog <= 10, "10 knots or less", "Faster than 10 knots"))
+```
+
+```{r}
+#| label: fig-map
+map_plot <- ggplot(map_points,
+                   aes(x = lon, y = lat, color = speed_group,
+                       text = paste0(
+                         "Date: ", date,
+                         "<br>Speed: ", sog, " knots",
+                         "<br>Ship length: ", length, " m"))) +
+  geom_point(size = 0.6, alpha = 0.5) +
+  facet_grid(season ~ year) +
+  scale_color_manual(values = c("10 knots or less" = in_color,
+                                "Faster than 10 knots" = "#A39377")) +
+  labs(x = "Longitude", y = "Latitude", color = NULL) +
+  custom_theme
+
+ggplotly(map_plot, tooltip = "text") |>
+  layout(legend = list(orientation = "h", x = 0, y = 1.12))
+```
+
 ## Finding 1
 
 ```{r}
