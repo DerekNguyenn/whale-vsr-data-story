@@ -17,8 +17,8 @@ in_color  <- "#1D6A96" # in season
 off_color <- "#B65A1A" # off season
 
 custom_theme <- theme_minimal() +
-  theme(plot.background = element_rect(fill = "#F4F1EA", color = NA),
-        panel.background = element_rect(fill = "#F4F1EA", color = NA))
+  theme(plot.background = element_rect(fill = "white", color = NA),
+        panel.background = element_rect(fill = "white", color = NA))
 ```
 
 ## Introduction
