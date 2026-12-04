@@ -15,6 +15,10 @@ library(plotly)
 
 in_color  <- "#1D6A96" # in season
 off_color <- "#B65A1A" # off season
+
+custom_theme <- theme_minimal() +
+  theme(plot.background = element_rect(fill = "#F4F1EA", color = NA),
+        panel.background = element_rect(fill = "#F4F1EA", color = NA))
 ```
 
 ## Introduction
@@ -57,4 +61,35 @@ ais_transits <- ais_clean |>
     slow = avg_speed <= 10,
     group = paste(year, "·", str_to_lower(season))
   )
+```
+
+### Finding 1
+
+```{r}
+share_summary <- ais_transits |>
+  group_by(year, season, group) |>
+  summarise(
+    trips = n(),
+    slow_trips = sum(slow),
+    share_slow = mean(slow)
+  ) |>
+  ungroup()
+```
+
+```{r}
+share_plot <- ggplot(share_summary,
+                     aes(x = share_slow, y = fct_rev(group), fill = season)) +
+  geom_col(width = 0.65) +
+  
+  # Threshold band
+  # 80-95% cooperation researchers say whales need
+  annotate("rect", xmin = 0.80, xmax = 0.95, ymin = 0.4, ymax = 4.6,
+           fill = "lightgreen", alpha = 0.5) +
+  scale_fill_manual(values = c("In season" = in_color, "Off season" = off_color)) +
+  scale_x_continuous(limits = c(0, 1), labels = scales::percent) +
+  labs(x = "Share of trips", y = NULL, fill = NULL) +
+  custom_theme
+
+ggplotly(share_plot, tooltip = "text") |>
+  layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
