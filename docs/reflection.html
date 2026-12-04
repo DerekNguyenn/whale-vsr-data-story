@@ -121,6 +121,10 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#audience-and-takeaway" id="toc-audience-and-takeaway" class="nav-link active" data-scroll-target="#audience-and-takeaway">Audience and Takeaway</a></li>
   <li><a href="#findings" id="toc-findings" class="nav-link" data-scroll-target="#findings">Findings</a></li>
+  <li><a href="#format" id="toc-format" class="nav-link" data-scroll-target="#format">Format</a></li>
+  <li><a href="#design-decisions" id="toc-design-decisions" class="nav-link" data-scroll-target="#design-decisions">Design Decisions</a></li>
+  <li><a href="#feedback-requested" id="toc-feedback-requested" class="nav-link" data-scroll-target="#feedback-requested">Feedback Requested</a></li>
+  <li><a href="#to-do" id="toc-to-do" class="nav-link" data-scroll-target="#to-do">To-do</a></li>
   </ul>
 </nav>
     </div>
@@ -160,6 +164,35 @@ ul.task-list li input[type="checkbox"] {
 <section id="findings" class="level3">
 <h3 class="anchored" data-anchor-id="findings">Findings</h3>
 <p>The in-season share of slow trips rose from 46% to 68% while the off-season share fell from 27% to 12.5%. In 2023, in-season ships clustered just under 10 knots. Ships over 300 m slowed in season (18 of 29) but almost never outside it (1 of 17). Together these test both sources’ claims. Ships respond to the request, as PMSA says, but not enough, as Morten et al.&nbsp;argue.</p>
+</section>
+<section id="format" class="level3">
+<h3 class="anchored" data-anchor-id="format">Format</h3>
+<p>I built an interactive website in Quarto with plotly. Board staff can read the story top to bottom, and hovering shows the trip counts behind every percentage, which matters with samples this small.</p>
+<p>The Shiny library was considered, but I decided to use plotly as there was code from an in-class activity I could reference.</p>
+</section>
+<section id="design-decisions" class="level3">
+<h3 class="anchored" data-anchor-id="design-decisions">Design Decisions</h3>
+<p>Blue always means in season and orange off season, a pair that stays distinguishable for colorblind readers.</p>
+<p>A map of ship positions comes before the findings, so readers see where the lanes run before they see any numbers.</p>
+<p>Each trip is a dot instead of a bar in a histogram, so readers see how few ships stand behind each group and how tightly 2023 ships cluster at 10 knots.</p>
+<p>The share chart shades the 80–95% target band, so progress is judged against what researchers say whales need.</p>
+</section>
+<section id="feedback-requested" class="level3">
+<h3 class="anchored" data-anchor-id="feedback-requested">Feedback Requested</h3>
+<ol type="1">
+<li>Is the permutation test clear without jargon?</li>
+<li>Does the map help, or should it be simpler?</li>
+<li>Is the takeaway too strong for only eight days of data?</li>
+</ol>
+</section>
+<section id="to-do" class="level3">
+<h3 class="anchored" data-anchor-id="to-do">To-do</h3>
+<ul>
+<li><p><strong>Priority:</strong> Add more days and 2022 data to see whether the 2023 pattern holds, following the same ships across seasons.</p></li>
+<li><p>The Quarto site uses a simple HTML theme called “flatly.” While I don’t foresee myself adding additional interactivity to the site beyond what the plotly library provides, I plan to style the site for more visual flair.</p></li>
+<li><p>Under Finding 2’s <em>Could This Be Luck?</em> section, I plan to add show the methodology and code for the permutation test. It will be present either on the same page or a separate one.</p></li>
+<li><p>The green band in Finding 1’s bar chart is a tentative color. This may be updated to be more color-blind friendly.</p></li>
+</ul>
 
 
 </section>
