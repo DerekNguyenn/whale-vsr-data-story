@@ -1,0 +1,7 @@
+---
+title: "Design and Reflection"
+subtitle: "Data story draft"
+author: "Derek Nguyen"
+---
+
+Lorem Ipsum
