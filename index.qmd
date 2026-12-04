@@ -89,7 +89,8 @@ map_points <- ais_clean |>
 ```
 
 ```{r}
-#| label: fig-map
+#| label: plot-map
+#| fig-cap: "Every large-ship position in my sample, about one per minute per ship. Blue positions were at 10 knots or less. Hover to see a position's speed, date and ship length."
 map_plot <- ggplot(map_points,
                    aes(x = lon, y = lat, color = speed_group,
                        text = paste0(
@@ -106,6 +107,8 @@ map_plot <- ggplot(map_points,
 ggplotly(map_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.12))
 ```
+
+The map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south.
 
 ## Finding 1
 
