@@ -251,6 +251,16 @@ The slowing lines up with the season, but the current data can't say *why* coope
 
 ## Limitations
 
+- **Small sample size**: Two days per group gives 15 to 35 trips. One busy or quiet day can swing a percentage.
+
+- **Season isn't the only difference:** March and August also differ in weather, traffic and which ships pass through, so the gap is *associated* with the season, not proven to be *caused* by it.
+
+- **Length stands in for size:** As AIS data doesn't record tonnage, a length over 108m was used as the threshold to classify "large ships." Smaller ships the request covers are left out, and AIS can't tell container ships from bulk carriers.
+
+- **One channel, not the entire coast**: About 20% of Los Angeles and Long Beach traffic takes a route south of the Channel Islands tha the study area misses (Morten et al., 2022), and the 2026 statewide zone is far larger.
+
+- **Ships, not whales:** AIS shows how ships move, not how many whales are struck. Whale strike and sighting records weren't publicly available, so this story measures how many ships slowed, not whether fewer whales were hit.
+
 ## Takeaway
 
 ## Sources
