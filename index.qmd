@@ -79,9 +79,12 @@ ais_transits <- ais_clean |>
 ```
 
 ```{r}
-set.seed(200)
+# A random sample of AIS positions
+set.seed(200) # pick the same sample every render
 map_points <- ais_clean |>
-  slice_sample(n = 5000) |>
+  slice_sample(n = 5000) |> # no. of samples
+  
+  # Label each position by at or under the 10-knot request
   mutate(speed_group = if_else(sog <= 10, "10 knots or less", "Faster than 10 knots"))
 ```
 
