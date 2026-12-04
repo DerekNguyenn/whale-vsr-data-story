@@ -201,6 +201,15 @@ ggplotly(dots_plot, tooltip = "text") |>
 
 In 2023, in-season ships slowed down to around 10 knots. The typical (median) in-season trip was 9.6 knots, and nearly every ship was within about 1 knot of 10. Before in 2019, in-season speeds were much more spread out, from about 8 to 20 knots. Off season, in both years, most ships cruised at 11 to 19 knots.
 
+### Could this be luck?
+
+With only 15 to 35 trips per group, a few unusual ships could create a gap by chance. To check, I shuffled the "in season" and "off season" labels like a deck of cards, 1,000 times, and counted how often the random labels produced a speed gap as big as the real one.
+
+| Year | Trips | Off-season ships were faster by | Shuffles with a gap that big | What it means |
+|:--------------|:--------------|:--------------|:--------------|:--------------|
+| 2023 | 58 | 3.2 knots | 0 of 1,000 | Very unlikely to be chance (p \< 0.001) |
+| 2019 | 50 | 1.8 knots | About 80 of 1,000 | Can't rule out chance (p \~ 0.08) |
+
 ## Finding 3: The biggest ships show the sharpest switch
 
 ```{r}
