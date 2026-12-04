@@ -40,6 +40,6 @@ The share chart shades the 80–95% target band, so progress is judged against w
 
 - The Quarto site uses a simple HTML theme called "flatly." While I don't foresee myself adding additional interactivity to the site beyond what the plotly library provides, I plan to style the site for more visual flair.
 
-- Under Finding 2's *Could This Be Luck?* section, I plan to add show the methodology and code for the permutation test. It will be present either on the same page or a separate one.
+- Under Finding 2's *Could This Be Luck?* section, I plan to show the methodology and code for the permutation test. It will be present either on the same page or a separate one.
 
 - The green band in Finding 1's bar chart is a tentative color. This may be updated to be more color-blind friendly.
