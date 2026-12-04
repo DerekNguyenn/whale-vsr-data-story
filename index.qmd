@@ -31,6 +31,35 @@ Due to the maneuverability (or lack thereof) of both whales and ships, neither c
 
 Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph)** in whale zones off California during whale season.
 
+Two groups that both support the program disagree on whether asking is enough:
+
+::::: views
+::: view
+[Scientists · Morten et al. (2022)]{.who}
+
+[Cooperation stayed under 50% every year from 2010 to 2019.]{.claim}
+
+Whales likely need 80–95% of ships to slow down, so the authors say mandatory limits should be considered. Their data stops in 2019.
+:::
+
+::: view
+[Shipping industry · PMSA (Moore, 2026)]{.who}
+
+[Voluntary programs "are effective."]{.claim}
+
+The Pacific Merchant Shipping Association points to record participation by companies enrolled in the program. Its figures cover only those companies.
+:::
+:::::
+
+::: question
+[The question]{.eyebrow}
+
+[In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.q}
+
+- Did any slowing happen year-round, or only in season?
+- Do the largest ships, over 300 meters, slow down too?
+:::
+
 ## Methodology
 
 Large ships carry a tracking beacon called **AIS** that broadcasts their position and speed every few seconds, similar to sharing your phone's location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).
