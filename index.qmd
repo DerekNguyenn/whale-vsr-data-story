@@ -79,7 +79,7 @@ share_summary <- ais_transits |>
 ```{r}
 share_plot <- ggplot(share_summary,
                      aes(x = share_slow, y = fct_rev(group), fill = season,
-                         text = paste("<br>", slow_trips, " of ", trips,
+                         text = paste0(slow_trips, " of ", trips,
                                       " trips at 10 knots or less (",
                                       round(share_slow * 100, 1), "%)"))) +
   geom_col(width = 0.65) +
@@ -101,7 +101,11 @@ ggplotly(share_plot, tooltip = "text") |>
 
 ```{r}
 dots_plot <- ggplot(ais_transits,
-                    aes(x = avg_speed, y = fct_rev(group), color = season)) +
+                    aes(x = avg_speed, y = fct_rev(group), color = season,
+                        text = paste0("Average speed: ", round(avg_speed, 1), 
+                                      " knots", 
+                                      "<br>Ship length: ", length, " m", 
+                                      "<br>Date: ", date))) +
   geom_vline(xintercept = 10, linetype = "dashed", color = "#1B2A33") +
   geom_jitter(width = 0, height = 0.18, size = 2.4, alpha = 0.8) +
   scale_color_manual(values = c("In season" = in_color, "Off season" = off_color)) +
