@@ -31,7 +31,7 @@ Due to the maneuverability (or lack thereof) of both whales and ships, neither c
 
 Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph)** in whale zones off California during whale season.
 
-## Code drafts
+## Methodology
 
 ```{r}
 ais_channel <- read_csv("ais_sb_channel.csv")
@@ -69,7 +69,7 @@ ais_transits <- ais_clean |>
   )
 ```
 
-### Finding 1
+## Finding 1
 
 ```{r}
 share_summary <- ais_transits |>
@@ -107,7 +107,7 @@ ggplotly(share_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
 
-### Finding 2
+## Finding 2
 
 ```{r}
 dots_plot <- ggplot(ais_transits,
@@ -128,7 +128,7 @@ ggplotly(dots_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
 
-### Finding 3
+## Finding 3
 
 ```{r}
 size_summary <- ais_transits |>
