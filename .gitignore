@@ -48,7 +48,7 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
@@ -62,3 +62,5 @@ src/*.dll
 
 # RStudio project file
 *.Rproj
+
+**/*.quarto_ipynb
