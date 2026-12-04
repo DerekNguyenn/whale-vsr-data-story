@@ -92,6 +92,8 @@ share_summary <- ais_transits |>
 ```
 
 ```{r}
+#| label: plot-share
+#| fig-cap: "Share of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar."
 share_plot <- ggplot(share_summary,
                      aes(x = share_slow, y = fct_rev(group), fill = season,
                          text = paste0(slow_trips, " of ", trips,
@@ -119,6 +121,7 @@ ggplotly(share_plot, tooltip = "text") |>
 ## Finding 2
 
 ```{r}
+#| label: plot-dots
 dots_plot <- ggplot(ais_transits,
                     aes(x = avg_speed, y = fct_rev(group), color = season,
                         text = paste0("Average speed: ", round(avg_speed, 1), 
@@ -140,6 +143,7 @@ ggplotly(dots_plot, tooltip = "text") |>
 ## Finding 3
 
 ```{r}
+#| label: plot-size
 size_summary <- ais_transits |>
   group_by(length_class, season) |>
   summarise(
