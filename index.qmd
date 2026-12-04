@@ -226,3 +226,5 @@ size_plot <- ggplot(size_summary,
 ggplotly(size_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
+
+Ships over 300 meters, about three football fields long and mostly container ships and car carriers, show the sharpest switch. In season, [18 of 29]{.in} of their trips were slow (62%). Off season, only [1 of 17]{.off} was. This matters, as the largest ships are the most dangerous in a strike (Garrison et al., 2025). Both years were combined, since splitting them would leave only 5 or 17 trips per bar.
