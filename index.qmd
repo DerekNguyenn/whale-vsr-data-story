@@ -21,6 +21,14 @@ custom_theme <- theme_minimal() +
         panel.background = element_rect(fill = "white", color = NA))
 ```
 
+::: callout-note
+**Note for Dr. Lisinker**
+
+GitHub repository commit history: <https://github.com/DerekNguyenn/whale-vsr-data-story/commits/main/>
+
+I will be working off a separate branch (<https://github.com/DerekNguyenn/whale-vsr-data-story/tree/dev>) after tonight (December 3rd), so the main branch remains a snapshot of my on-time submission. Please grade the main branch. Thank you!
+:::
+
 ## Introduction
 
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
