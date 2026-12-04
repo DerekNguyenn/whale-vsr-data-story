@@ -96,3 +96,20 @@ share_plot <- ggplot(share_summary,
 ggplotly(share_plot, tooltip = "text") |>
   layout(legend = list(orientation = "h", x = 0, y = 1.15))
 ```
+
+### Finding 2
+
+```{r}
+dots_plot <- ggplot(ais_transits,
+                    aes(x = avg_speed, y = fct_rev(group), color = season)) +
+  geom_vline(xintercept = 10, linetype = "dashed", color = "#1B2A33") +
+  geom_jitter(width = 0, height = 0.18, size = 2.4, alpha = 0.8) +
+  scale_color_manual(values = c("In season" = in_color, "Off season" = off_color)) +
+  labs(x = "Average speed (knots)", 
+       y = NULL, 
+       color = NULL) +
+  custom_theme
+
+ggplotly(dots_plot, tooltip = "text") |>
+  layout(legend = list(orientation = "h", x = 0, y = 1.15))
+```
