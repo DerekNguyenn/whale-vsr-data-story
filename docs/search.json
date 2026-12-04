@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Slowing for Whales",
     "section": "",
-    "text": "Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.\nDue to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can’t swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, speed is the primary controlling factor."
+    "text": "Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.\n\n\n\n\n\n\n83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017)\n\n\n\n\n57 stranded whales found with ship-strike injuries from 2007 to 2019. Most struck whales sink, so this is an undercount (Morten et al., 2022)\n\n\n55% of ship passages drew any reaction from tracked blue whales, and none moved sideways out of the way (McKenna et al., 2015)\n\n\n\nDue to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can’t swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, speed is the primary controlling factor."
   },
   {
     "objectID": "index.html#introduction",
     "href": "index.html#introduction",
     "title": "Slowing for Whales",
     "section": "",
-    "text": "Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.\nDue to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can’t swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, speed is the primary controlling factor."
+    "text": "Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.\n\n\n\n\n\n\n83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017)\n\n\n\n\n57 stranded whales found with ship-strike injuries from 2007 to 2019. Most struck whales sink, so this is an undercount (Morten et al., 2022)\n\n\n55% of ship passages drew any reaction from tracked blue whales, and none moved sideways out of the way (McKenna et al., 2015)\n\n\n\nDue to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can’t swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, speed is the primary controlling factor."
   },
   {
     "objectID": "index.html#voluntary-speed-reduction",
@@ -28,18 +28,18 @@
     "text": "Methodology\nLarge ships carry a tracking beacon called AIS that broadcasts their position and speed every few seconds, similar to sharing your phone’s location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).\n\nConstraints\n\n8 weekdays: two in March (off season) and two in August (in season), in both 2019 and 2023.\nOne stretch of the lanes: the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.\nLarge ships only: cargo ships, tankers and cruise ships longer than 108 meters.\n108 trips: a trip is one ship’s pass through the lanes on one day. It counts as slow if its average speed was 10 knots or less.\n\n\n\n\n\nEvery large-ship position in my sample, about one per minute per ship. Blue positions were at 10 knots or less. Hover to see a position’s speed, date and ship length.\n\n\nThe map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south."
   },
   {
-    "objectID": "index.html#finding-1",
-    "href": "index.html#finding-1",
+    "objectID": "index.html#finding-1-more-ships-slow-down-in-season",
+    "href": "index.html#finding-1-more-ships-slow-down-in-season",
     "title": "Slowing for Whales",
-    "section": "Finding 1",
-    "text": "Finding 1\n\n\n\n\nShare of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar.\n\n\nIn season, the share of slow trips rose from 46% in 2019 to 68% in 2023, about 7 in every 10 ships. Off season, it went from 27% to 12.5%, about 1 in 8.\nThe gap between the season and the rest of the year widened from about 19 points to about 55. Still, neither group reaches the 80–95% target threshold.\nMy 2019 result lines up with Morten et al.’s finding of under-50% cooperation that year, although they measured the share of distance at 10 knots or less, not whole trips, so the numbers aren’t directly comparable."
+    "section": "Finding 1: More ships slow down in season",
+    "text": "Finding 1: More ships slow down in season\n\n\n\n\nShare of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar.\n\n\nIn season, the share of slow trips rose from 46% in 2019 to 68% in 2023, about 7 in every 10 ships. Off season, it went from 27% to 12.5%, about 1 in 8.\nThe gap between the season and the rest of the year widened from about 19 points to about 55. Still, neither group reaches the 80–95% target threshold.\nMy 2019 result lines up with Morten et al.’s finding of under-50% cooperation that year, although they measured the share of distance at 10 knots or less, not whole trips, so the numbers aren’t directly comparable."
   },
   {
-    "objectID": "index.html#finding-2",
-    "href": "index.html#finding-2",
+    "objectID": "index.html#finding-2-ships-aim-for-the-requested-speed",
+    "href": "index.html#finding-2-ships-aim-for-the-requested-speed",
     "title": "Slowing for Whales",
-    "section": "Finding 2",
-    "text": "Finding 2"
+    "section": "Finding 2: Ships aim for the requested speed",
+    "text": "Finding 2: Ships aim for the requested speed\n\n\n\n\nEach dot is one ship’s trip through the channel, placed at its average speed. The dashed line is 10 knots. Hover to see the ship’s length and the date.\n\n\nIn 2023, in-season ships slowed down to around 10 knots. The typical (median) in-season trip was 9.6 knots, and nearly every ship was within about 1 knot of 10. Before in 2019, in-season speeds were much more spread out, from about 8 to 20 knots. Off season, in both years, most ships cruised at 11 to 19 knots."
   },
   {
     "objectID": "index.html#finding-3",
