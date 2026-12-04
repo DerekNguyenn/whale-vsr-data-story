@@ -25,8 +25,9 @@ custom_theme <- theme_minimal() +
 
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
 
-| 83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017) |
+|  |
 |----|
+| **83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017)** |
 | **57 stranded whales found with ship-strike injuries from 2007 to 2019. Most struck whales sink, so this is an undercount (Morten et al., 2022)** |
 | **55% of ship passages drew any reaction from tracked blue whales, and none moved sideways out of the way (McKenna et al., 2015)** |
 
