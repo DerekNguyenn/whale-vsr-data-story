@@ -21,10 +21,31 @@
     "text": "Voluntary Speed Reduction\nSince 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to 10 knots (about 11.5 mph) in whale zones off California during whale season."
   },
   {
-    "objectID": "index.html#code-drafts",
-    "href": "index.html#code-drafts",
+    "objectID": "index.html#methodology",
+    "href": "index.html#methodology",
     "title": "Slowing for Whales",
-    "section": "Code drafts",
-    "text": "Code drafts\n\nFinding 1\n\n\n\n\n\n\n\n\nFinding 2\n\n\n\n\n\n\n\n\nFinding 3"
+    "section": "Methodology",
+    "text": "Methodology\nLarge ships carry a tracking beacon called AIS that broadcasts their position and speed every few seconds, similar to sharing your phone’s location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).\n\nConstraints\n\n8 weekdays: two in March (off season) and two in August (in season), in both 2019 and 2023.\nOne stretch of the lanes: the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.\nLarge ships only: cargo ships, tankers and cruise ships longer than 108 meters.\n108 trips: a trip is one ship’s pass through the lanes on one day. It counts as slow if its average speed was 10 knots or less."
+  },
+  {
+    "objectID": "index.html#finding-1",
+    "href": "index.html#finding-1",
+    "title": "Slowing for Whales",
+    "section": "Finding 1",
+    "text": "Finding 1\n\n\n\n\nShare of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar."
+  },
+  {
+    "objectID": "index.html#finding-2",
+    "href": "index.html#finding-2",
+    "title": "Slowing for Whales",
+    "section": "Finding 2",
+    "text": "Finding 2"
+  },
+  {
+    "objectID": "index.html#finding-3",
+    "href": "index.html#finding-3",
+    "title": "Slowing for Whales",
+    "section": "Finding 3",
+    "text": "Finding 3"
   }
 ]
