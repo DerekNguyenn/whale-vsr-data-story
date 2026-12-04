@@ -39,7 +39,7 @@
     "href": "index.html#finding-2-ships-aim-for-the-requested-speed",
     "title": "Slowing for Whales",
     "section": "Finding 2: Ships aim for the requested speed",
-    "text": "Finding 2: Ships aim for the requested speed\n\n\n\n\nEach dot is one ship’s trip through the channel, placed at its average speed. The dashed line is 10 knots. Hover to see the ship’s length and the date.\n\n\nIn 2023, in-season ships slowed down to around 10 knots. The typical (median) in-season trip was 9.6 knots, and nearly every ship was within about 1 knot of 10. Before in 2019, in-season speeds were much more spread out, from about 8 to 20 knots. Off season, in both years, most ships cruised at 11 to 19 knots."
+    "text": "Finding 2: Ships aim for the requested speed\n\n\n\n\nEach dot is one ship’s trip through the channel, placed at its average speed. The dashed line is 10 knots. Hover to see the ship’s length and the date.\n\n\nIn 2023, in-season ships slowed down to around 10 knots. The typical (median) in-season trip was 9.6 knots, and nearly every ship was within about 1 knot of 10. Before in 2019, in-season speeds were much more spread out, from about 8 to 20 knots. Off season, in both years, most ships cruised at 11 to 19 knots.\n\nCould this be luck?\nWith only 15 to 35 trips per group, a few unusual ships could create a gap by chance. To check, I shuffled the “in season” and “off season” labels like a deck of cards, 1,000 times, and counted how often the random labels produced a speed gap as big as the real one.\n\n\n\n\n\n\n\n\n\n\nYear\nTrips\nOff-season ships were faster by\nShuffles with a gap that big\nWhat it means\n\n\n\n\n2023\n58\n3.2 knots\n0 of 1,000\nVery unlikely to be chance (p &lt; 0.001)\n\n\n2019\n50\n1.8 knots\nAbout 80 of 1,000\nCan’t rule out chance (p ~ 0.08)"
   },
   {
     "objectID": "index.html#finding-3-the-biggest-ships-show-the-sharpest-switch",
@@ -60,7 +60,7 @@
     "href": "index.html#limitations",
     "title": "Slowing for Whales",
     "section": "Limitations",
-    "text": "Limitations"
+    "text": "Limitations\n\nSmall sample size: Two days per group gives 15 to 35 trips. One busy or quiet day can swing a percentage.\nSeason isn’t the only difference: March and August also differ in weather, traffic and which ships pass through, so the gap is associated with the season, not proven to be caused by it.\nLength stands in for size: As AIS data doesn’t record tonnage, a length over 108m was used as the threshold to classify “large ships.” Smaller ships the request covers are left out, and AIS can’t tell container ships from bulk carriers.\nOne channel, not the entire coast: About 20% of Los Angeles and Long Beach traffic takes a route south of the Channel Islands tha the study area misses (Morten et al., 2022), and the 2026 statewide zone is far larger.\nShips, not whales: AIS shows how ships move, not how many whales are struck. Whale strike and sighting records weren’t publicly available, so this story measures how many ships slowed, not whether fewer whales were hit."
   },
   {
     "objectID": "index.html#takeaway",
