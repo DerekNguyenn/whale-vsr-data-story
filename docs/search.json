@@ -25,14 +25,14 @@
     "href": "index.html#methodology",
     "title": "Slowing for Whales",
     "section": "Methodology",
-    "text": "Methodology\nLarge ships carry a tracking beacon called AIS that broadcasts their position and speed every few seconds, similar to sharing your phone’s location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).\n\nConstraints\n\n8 weekdays: two in March (off season) and two in August (in season), in both 2019 and 2023.\nOne stretch of the lanes: the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.\nLarge ships only: cargo ships, tankers and cruise ships longer than 108 meters.\n108 trips: a trip is one ship’s pass through the lanes on one day. It counts as slow if its average speed was 10 knots or less.\n\n\n\n\n\n\n\n\n\nFigure 1"
+    "text": "Methodology\nLarge ships carry a tracking beacon called AIS that broadcasts their position and speed every few seconds, similar to sharing your phone’s location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).\n\nConstraints\n\n8 weekdays: two in March (off season) and two in August (in season), in both 2019 and 2023.\nOne stretch of the lanes: the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.\nLarge ships only: cargo ships, tankers and cruise ships longer than 108 meters.\n108 trips: a trip is one ship’s pass through the lanes on one day. It counts as slow if its average speed was 10 knots or less.\n\n\n\n\n\nEvery large-ship position in my sample, about one per minute per ship. Blue positions were at 10 knots or less. Hover to see a position’s speed, date and ship length.\n\n\nThe map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south."
   },
   {
     "objectID": "index.html#finding-1",
     "href": "index.html#finding-1",
     "title": "Slowing for Whales",
     "section": "Finding 1",
-    "text": "Finding 1\n\n\n\n\nShare of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar."
+    "text": "Finding 1\n\n\n\n\nShare of large-ship trips that averaged 10 knots or less. The green (tentative) band marks the 80–95% cooperation researchers estimate whales need (Morten et al., 2022). Hover for the number of trips behind each bar.\n\n\nIn season, the share of slow trips rose from 46% in 2019 to 68% in 2023, about 7 in every 10 ships. Off season, it went from 27% to 12.5%, about 1 in 8.\nThe gap between the season and the rest of the year widened from about 19 points to about 55. Still, neither group reaches the 80–95% target threshold.\nMy 2019 result lines up with Morten et al.’s finding of under-50% cooperation that year, although they measured the share of distance at 10 knots or less, not whole trips, so the numbers aren’t directly comparable."
   },
   {
     "objectID": "index.html#finding-2",
