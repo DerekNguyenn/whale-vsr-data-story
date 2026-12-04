@@ -51,6 +51,8 @@ Two groups that both support the program disagree on whether asking is enough:
 - Do the largest ships, over 300 meters, slow down too?
 :::
 
+My intended audience is staff of the California Ocean Protection Council and the boards of the coastal air pollution control districts that run the program, as they review its first statewide season.
+
 ## Methodology
 
 Large ships carry a tracking beacon called **AIS** that broadcasts their position and speed every few seconds, similar to sharing your phone's location with friends. NOAA publishes these records as one file per day for the whole country (NOAA Office for Coastal Management & BOEM, n.d.).
