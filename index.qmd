@@ -276,3 +276,17 @@ For a board reviewing the first statewide season, the question is less "does vol
 - Which ships make up the third that still don't slow down?
 
 ## Sources
+
+Garrison, L. P., Lisi, N. E., Gahm, M., Patterson, E. M., Blondin, H., & Good, C. P. (2025). The effects of vessel speed and size on the lethality of strikes of large whales in U.S. waters. *Frontiers in Marine Science, 11*, Article 1467387. <https://doi.org/10.3389/fmars.2024.1467387>
+
+McKenna, M. F., Calambokidis, J., Oleson, E. M., Laist, D. W., & Goldbogen, J. A. (2015). Simultaneous tracking of blue whales and large ships demonstrates limited behavioral responses for avoiding collision. *Endangered Species Research, 27*(3), 219–232. <https://doi.org/10.3354/esr00666>
+
+Moore, J. M. (2026, January 29). *Maritime industry successfully protects whales through voluntary partnerships*. Pacific Merchant Shipping Association. <https://www.pmsaship.com/maritime-insights-blog/maritime-industry-successfully-protects-whales-through-voluntary-partnerships>
+
+Morten, J., Freedman, R., Adams, J. D., Wilson, J., Rubinstein, A., & Hastings, S. (2022). Evaluating adherence with voluntary slow speed initiatives to protect endangered whales. *Frontiers in Marine Science, 9*, Article 833206. <https://doi.org/10.3389/fmars.2022.833206>
+
+NOAA Office for Coastal Management & Bureau of Ocean Energy Management. (n.d.). *Nationwide Automatic Identification System (AIS)* \[Data set\]. Marine Cadastre. Retrieved November 19, 2026, from <https://hub.marinecadastre.gov/pages/vesseltraffic>
+
+Protecting Blue Whales and Blue Skies. (2026). *60 global shipping lines on track for record year as voluntary vessel speed reduction program expands coastwide July 1*. <https://www.ourair.org/?p=75445>
+
+Rockwood, R. C., Calambokidis, J., & Jahncke, J. (2017). High mortality of blue, humpback and fin whales from modeling of vessel collisions on the U.S. West Coast suggests population impacts and insufficient protection. *PLOS ONE, 12*(8), Article e0183052. <https://doi.org/10.1371/journal.pone.0183052>
