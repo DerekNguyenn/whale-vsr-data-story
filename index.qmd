@@ -33,28 +33,13 @@ Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked
 
 Two groups that both support the program disagree on whether asking is enough:
 
-::::: views
-::: view
-[Scientists · Morten et al. (2022)]{.who}
+| Scientists · Morten et al. (2022) | Shipping industry · PMSA (Moore, 2026) |
+|----|----|
+| Cooperation stayed under 50% every year from 2010 to 2019. | Voluntary programs "are effective." |
+| Whales likely need 80–95% of ships to slow down, so the authors say mandatory limits should be considered. Their data stops in 2019. | The Pacific Merchant Shipping Association points to record participation by companies enrolled in the program. Its figures cover only those companies. |
 
-[Cooperation stayed under 50% every year from 2010 to 2019.]{.claim}
-
-Whales likely need 80–95% of ships to slow down, so the authors say mandatory limits should be considered. Their data stops in 2019.
-:::
-
-::: view
-[Shipping industry · PMSA (Moore, 2026)]{.who}
-
-[Voluntary programs "are effective."]{.claim}
-
-The Pacific Merchant Shipping Association points to record participation by companies enrolled in the program. Its figures cover only those companies.
-:::
-:::::
-
-::: question
-[The question]{.eyebrow}
-
-[In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.q}
+::: {.callout-note title="Research Question"}
+[In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.fs-5 .fw-semibold}
 
 - Did any slowing happen year-round, or only in season?
 - Do the largest ships, over 300 meters, slow down too?
