@@ -78,7 +78,10 @@ share_summary <- ais_transits |>
 
 ```{r}
 share_plot <- ggplot(share_summary,
-                     aes(x = share_slow, y = fct_rev(group), fill = season)) +
+                     aes(x = share_slow, y = fct_rev(group), fill = season,
+                         text = paste("<br>", slow_trips, " of ", trips,
+                                      " trips at 10 knots or less (",
+                                      round(share_slow * 100, 1), "%)"))) +
   geom_col(width = 0.65) +
   
   # Threshold band
