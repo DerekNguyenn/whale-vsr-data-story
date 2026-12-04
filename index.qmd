@@ -263,4 +263,16 @@ The slowing lines up with the season, but the current data can't say *why* coope
 
 ## Takeaway
 
+:::: {.callout-note appearance="simple"}
+::: {}
+[The voluntary 10-knot request is working better than it did in 2019: most large ships now slow down when asked, and almost none do when they aren't. But about 1 in 3 still don't, and that is short of what researchers say whales need.]{.big}
+:::
+::::
+
+For a board reviewing the first statewide season, the question is less "does voluntary work at all?" and more "can it close the last gap?" Questions that remain:
+
+- Does the 2023 pattern hold across more days, and in 2024 and 2025?
+- Do the *same* ships that slow in August speed up in March?
+- Which ships make up the third that still don't slow down?
+
 ## Sources
