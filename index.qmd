@@ -179,6 +179,7 @@ My 2019 result lines up with Morten et al.'s finding of under-50% cooperation th
 
 ```{r}
 #| label: plot-dots
+#| fig-cap: "Each dot is one ship's trip through the channel, placed at its average speed. The dashed line is 10 knots. Hover to see the ship's length and the date."
 dots_plot <- ggplot(ais_transits,
                     aes(x = avg_speed, y = fct_rev(group), color = season,
                         text = paste0("Average speed: ", round(avg_speed, 1), 
