@@ -48,10 +48,6 @@ Due to the maneuverability (or lack thereof) of both whales and ships, neither c
 
 Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph)** in whale zones off California during whale season. In 2026, the program expanded statewide, from the Oregon border to the Mexico border, with a record 60 shipping lines enrolled (Protecting Blue Whales and Blue Skies, 2026).
 
-```{r}
-knitr::include_url("https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1", height = "500px")
-```
-
 Two groups that both support the program disagree on whether asking is enough:
 
 | Scientists · Morten et al. (2022) | Shipping industry · PMSA (Moore, 2026) |
@@ -78,6 +74,16 @@ Large ships carry a tracking beacon called **AIS** that broadcasts their positio
 - **One stretch of the lanes:** the part of the Santa Barbara Channel shipping lanes that has been inside the whale zone every year since 2019.
 - **Large ships only:** cargo ships, tankers and cruise ships longer than 108 meters.
 - **301 trips:** a trip is one ship's pass through the lanes on one day. It counts as **slow** if its average speed was 10 knots or less.
+
+### Study area
+
+The Whale Atlas maps whale protection zones around the world, including California's vessel speed reduction zones. This story covers the Santa Barbara Channel shipping lanes from just east of Point Conception to off Carpinteria, between the mainland and the northern Channel Islands. Zoom in on the channel and click any zone to see its season and speed request. For a better viewing experience, it is **highly recommended** to open the map in a separate window.
+
+```{r}
+knitr::include_url("https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1", height = "500px")
+```
+
+*Whale Atlas created by Danielle Alvarez with the California Marine Sanctuary Foundation and Protecting Blue Whales and Blue Skies. Shipping lane data: World Shipping Council Whale Chart. Not for navigation.*
 
 ```{r}
 ais_channel <- read_csv(latest_csv)
@@ -294,6 +300,8 @@ For a board reviewing the first statewide season, the question is less "does vol
 - Which ships make up the quarter that still don't slow down?
 
 ## Sources
+
+Alvarez, D. (n.d.). *Whale Atlas* \[Interactive map\]. California Marine Sanctuary Foundation & Protecting Blue Whales and Blue Skies. Retrieved December 9, 2026, from <https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1>
 
 Garrison, L. P., Lisi, N. E., Gahm, M., Patterson, E. M., Blondin, H., & Good, C. P. (2025). The effects of vessel speed and size on the lethality of strikes of large whales in U.S. waters. *Frontiers in Marine Science, 11*, Article 1467387. <https://doi.org/10.3389/fmars.2024.1467387>
 
