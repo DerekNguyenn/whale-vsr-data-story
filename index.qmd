@@ -77,7 +77,21 @@ Large ships carry a tracking beacon called **AIS** that broadcasts their positio
 
 ### Study area
 
-The Whale Atlas maps whale protection zones around the world, including California's vessel speed reduction zones. This story covers the Santa Barbara Channel shipping lanes from just east of Point Conception to off Carpinteria, between the mainland and the northern Channel Islands. Zoom in on the channel and click any zone to see its season and speed request. For a better viewing experience, it is **highly recommended** to open the map in a separate window.
+The [Whale Atlas](https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1) maps whale protection zones around the world, including California's vessel speed reduction zones. This story covers the Santa Barbara Channel shipping lanes from just east of Point Conception to off Carpinteria, between the mainland and the northern Channel Islands.
+
+```{r}
+#| fig-cap: "The Santa Barbara Channel shipping lanes (teal) run past the northern Channel Islands. The gray area is a whale protection zone. The box marks the stretch of lanes used in this story."
+#| fig-alt: "Whale Atlas map of the Santa Barbara Channel showing two shipping lanes running from Point Conception southeast past Ventura, north of the Channel Islands."
+knitr::include_graphics("images/study-area-full-lanes.png")
+```
+
+```{r}
+#| fig-cap: "The study area up close: the two one-way lanes between the mainland (Isla Vista to Carpinteria) and San Miguel, Santa Rosa and Santa Cruz islands."
+#| fig-alt: "Zoomed-in Whale Atlas map of the two parallel shipping lanes in the Santa Barbara Channel, with Santa Barbara on the coast above and three Channel Islands below."
+knitr::include_graphics("images/study-area-zoom.png")
+```
+
+Both maps are screenshots of the [interactive Whale Atlas](https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1) below. Zoom in on the channel and click any zone to see its season and speed request. For a better viewing experience, it is **highly recommended** to open the map in a separate window.
 
 ```{r}
 knitr::include_url("https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1", height = "500px")
