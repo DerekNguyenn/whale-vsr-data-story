@@ -162,14 +162,20 @@ map_plot <- ggplot(map_points,
   facet_grid(season ~ year) +
   scale_color_manual(values = c("10 knots or less" = in_color,
                                 "Faster than 10 knots" = "#A39377")) +
-  labs(x = "Longitude", y = "Latitude", color = NULL) +
+  # Show coordinates as compass directions (e.g. 120.2°W) instead of negative numbers
+  scale_x_continuous(breaks = c(-120.2, -119.8),
+                     labels = \(x) paste0(abs(x), "\u00b0W")) +
+  scale_y_continuous(labels = \(y) paste0(y, "\u00b0N")) +
+  labs(title = "In season, more ships slow down each year; off season, most stay fast",
+       x = "Longitude (west to east)", y = "Latitude (south to north)", color = NULL) +
   custom_theme
 
 ggplotly(map_plot, tooltip = "text") |>
-  layout(legend = list(orientation = "h", x = 0, y = 1.12))
+  layout(margin = list(t = 90), # room for the title above the legend
+         legend = list(orientation = "h", x = 0, y = 1.12))
 ```
 
-The map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south.
+The map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south. Latitude and longitude work like a grid laid over the globe: latitude counts degrees north of the equator, so higher on the chart is farther north, and longitude counts degrees west of Greenwich, England, so farther right is farther east.
 
 ## Finding 1: More ships slow down in season
 
