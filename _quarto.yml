@@ -15,3 +15,4 @@ format:
   html:
     theme: flatly
     toc: true
+    lightbox: true
