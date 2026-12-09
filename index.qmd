@@ -13,6 +13,8 @@ execute:
 library(tidyverse)
 library(plotly)
 
+latest_csv <- "ais_sb_channel_2026-12-09.csv"
+
 in_color  <- "#1D6A96" # in season
 off_color <- "#B65A1A" # off season
 
@@ -34,7 +36,7 @@ I will be working off a separate branch (<https://github.com/DerekNguyenn/whale-
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
 
 |  |
-|----|
+|------------------------------------------------------------------------|
 | **83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017)** |
 | **57 stranded whales found with ship-strike injuries from 2007 to 2019. Most struck whales sink, so this is an undercount (Morten et al., 2022)** |
 | **55% of ship passages drew any reaction from tracked blue whales, and none moved sideways out of the way (McKenna et al., 2015)** |
@@ -48,7 +50,7 @@ Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked
 Two groups that both support the program disagree on whether asking is enough:
 
 | Scientists · Morten et al. (2022) | Shipping industry · PMSA (Moore, 2026) |
-|----|----|
+|------------------------------------|------------------------------------|
 | Cooperation stayed under 50% every year from 2010 to 2019. | Voluntary programs "are effective." |
 | Whales likely need 80–95% of ships to slow down, so the authors say mandatory limits should be considered. Their data stops in 2019. | The Pacific Merchant Shipping Association points to record participation by companies enrolled in the program. Its figures cover only those companies. |
 
@@ -73,7 +75,7 @@ Large ships carry a tracking beacon called **AIS** that broadcasts their positio
 - **108 trips:** a trip is one ship's pass through the lanes on one day. It counts as **slow** if its average speed was 10 knots or less.
 
 ```{r}
-ais_channel <- read_csv("ais_sb_channel.csv")
+ais_channel <- read_csv(latest_csv)
 
 # Large commercial ships, real speeds only
 ais_clean <- ais_channel |>
@@ -251,7 +253,7 @@ Ships over 300 meters, about three football fields long and mostly container shi
 ## Analysis
 
 | In favor of... |   |
-|----|----|
+|------------------------------------|------------------------------------|
 | **PMSA** | Ships respond to the request. More of them slowed in season in 2023 than in 2019, and they slowed to the requested number. |
 | **Morten et al.** | Cooperation is still falling short. About 7 in 10 ships slowed in 2023, below the 80–95% researchers estimate whales need. About 1 in 3 did not. |
 
