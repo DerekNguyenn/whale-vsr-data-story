@@ -88,7 +88,7 @@ The [Whale Atlas](https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79
 ::: {layout-ncol=2}
 
 ```{r}
-#| fig-cap: "The Santa Barbara Channel shipping lanes (teal) run past the northern Channel Islands. The gray area is a whale protection zone. The box marks the stretch of lanes used in this story."
+#| fig-cap: "The Santa Barbara Channel shipping lanes (teal) run past the northern Channel Islands. The gray area is a whale protection zone. The yellow outline marks the stretch of lanes used in this story."
 #| fig-alt: "Whale Atlas map of the Santa Barbara Channel showing two shipping lanes running from Point Conception southeast past Ventura, north of the Channel Islands."
 knitr::include_graphics("images/study-area-full-lanes.png")
 ```
@@ -331,7 +331,7 @@ For a board reviewing the first statewide season, the question is less "does vol
 
 ## Sources
 
-Alvarez, D. (n.d.). *Whale Atlas* \[Interactive map\]. California Marine Sanctuary Foundation & Protecting Blue Whales and Blue Skies. Retrieved December 9, 2026, from <https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1>
+Alvarez, D. (2026). *Whale Atlas* \[Interactive map\]. California Marine Sanctuary Foundation & Protecting Blue Whales and Blue Skies. Retrieved December 9, 2026, from <https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1>
 
 Calambokidis, J. (2008). *Ship and blue whale* \[Photograph\]. Cascadia Research Collective. In S. Marquis (2023), *Global shipping companies slow down to protect whales*. NOAA Office of National Marine Sanctuaries. <https://sanctuaries.noaa.gov/news/jul23/shipping-companies-slow-down.html>
 
