@@ -265,6 +265,16 @@ With 31 to 61 trips per group, a few unusual ships could still create a gap by c
 | 2022 | 110 | 2.6 knots | 0 of 1,000 | Very unlikely to be chance (p \< 0.001) |
 | 2023 | 106 | 2.3 knots | 0 of 1,000 | Very unlikely to be chance (p \< 0.001) |
 
+The table comes from `permutation_test.R`. For each year, it compares the difference in average trip speed (off season minus in season) with the differences from 1,000 shuffles, counting gaps at least as large in either direction.
+
+```{r}
+#| eval: false
+#| echo: true
+#| code-fold: true
+#| code-summary: "Show permutation test code"
+#| file: permutation_test.R
+```
+
 ## Finding 3: The biggest ships show the sharpest switch
 
 ```{r}
