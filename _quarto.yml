@@ -13,6 +13,6 @@ website:
 
 format:
   html:
-    theme: flatly
+    theme: [flatly, styles.scss]
     toc: true
     lightbox: true

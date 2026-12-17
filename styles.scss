@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Public+Sans:wght@400;600;700&display=swap');
+
+$body-color: #33434C;
+$headings-color: #1B2A33;
+$link-color: #1D6A96;
+$font-family-sans-serif: "Public Sans", Arial, sans-serif;
+$headings-font-family: "EB Garamond", Georgia, serif;
+$font-size-root: 18px;
+
+/*-- scss:rules --*/
+// Title block
+h1.title { font-size: 3.2rem; font-weight: 600; line-height: 1.05; }
+.subtitle { font-size: 1.35rem; color: #46555E; }
+
+// Section headings
+h2 { font-size: 2.2rem; font-weight: 600; margin-top: 3.5rem; padding-bottom: .3rem; border-bottom: 2px solid #DEE2E6; }
+h3 { font-size: 1.5rem; font-weight: 600; margin-top: 2rem; }
+p, li { line-height: 1.6; }
+
+// Numbers colored by season, matching the charts
+.in  { color: #1D6A96; font-weight: 700; }
+.off { color: #B65A1A; font-weight: 700; }
+
+// Callouts (research question, takeaway)
+.callout { border-radius: 12px; }
+.big { font-family: "EB Garamond", Georgia, serif; font-size: 1.6rem; line-height: 1.3; color: #1B2A33; }
+
+// Captions
+figcaption, .figure-caption { color: #46555E; font-size: .92rem; }
