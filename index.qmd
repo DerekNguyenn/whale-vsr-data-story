@@ -36,6 +36,12 @@ I will be working off a separate branch (<https://github.com/DerekNguyenn/whale-
 
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
 
+```{r}
+#| fig-cap: "A blue whale lifts its tail to dive as a car carrier passes behind it off the California coast. Photo: John Calambokidis/Cascadia Research Collective."
+#| fig-alt: "The tail of a diving blue whale above the water, with a large blue-and-white car carrier ship on the horizon behind it."
+knitr::include_graphics("images/whale-ship.jpg")
+```
+
 |  |
 |------------------------------------------------------------------------|
 | **83 whales estimated killed by ships along the West Coast each season (Rockwood et al., 2017)** |
@@ -326,6 +332,8 @@ For a board reviewing the first statewide season, the question is less "does vol
 ## Sources
 
 Alvarez, D. (n.d.). *Whale Atlas* \[Interactive map\]. California Marine Sanctuary Foundation & Protecting Blue Whales and Blue Skies. Retrieved December 9, 2026, from <https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1>
+
+Calambokidis, J. (2008). *Ship and blue whale* \[Photograph\]. Cascadia Research Collective. In S. Marquis (2023), *Global shipping companies slow down to protect whales*. NOAA Office of National Marine Sanctuaries. <https://sanctuaries.noaa.gov/news/jul23/shipping-companies-slow-down.html>
 
 Garrison, L. P., Lisi, N. E., Gahm, M., Patterson, E. M., Blondin, H., & Good, C. P. (2025). The effects of vessel speed and size on the lethality of strikes of large whales in U.S. waters. *Frontiers in Marine Science, 11*, Article 1467387. <https://doi.org/10.3389/fmars.2024.1467387>
 
