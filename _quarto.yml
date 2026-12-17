@@ -4,12 +4,6 @@ project:
 
 website:
   title: "Slowing for Whales"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Story
-      - href: reflection.qmd
-        text: Reflection
 
 format:
   html:
