@@ -190,7 +190,7 @@ ggplotly(map_plot, tooltip = "text") |>
 
 The map features two one-way lanes, with the mainland coast to the north and the Channel Islands to the south. Latitude and longitude work like a grid laid over the globe: latitude counts degrees north of the equator, so higher on the chart is farther north, and longitude counts degrees west of Greenwich, England, so farther right is farther east.
 
-## Finding 1: More ships slow down in season
+## Finding 1: More ships slow down in season, but not enough yet
 
 ```{r}
 share_summary <- ais_transits |>
