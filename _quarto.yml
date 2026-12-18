@@ -4,14 +4,12 @@ project:
 
 website:
   title: "Slowing for Whales"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Story
-      - href: reflection.qmd
-        text: Reflection
 
 format:
   html:
-    theme: flatly
+    theme: [flatly, styles.scss]
     toc: true
+    lightbox: true
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: true
