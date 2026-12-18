@@ -35,6 +35,17 @@ GitHub repository commit history: <https://github.com/DerekNguyenn/whale-vsr-dat
 I will be working off a separate branch (<https://github.com/DerekNguyenn/whale-vsr-data-story/tree/dev>) after tonight (December 3rd), so the main branch remains a snapshot of my on-time submission. Please grade the main branch. Thank you!
 :::
 
+::: {.callout-note title="Research Question"}
+[In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.fs-5 .fw-semibold}
+
+- Did any slowing happen year-round, or only in season?
+- Do the largest ships, over 300 meters, slow down too?
+
+**Short answer:** Yes, about 3 in 4 ships slowed in season in 2023. This is still short of the 80–95% researchers say whales need.
+:::
+
+My intended audience is staff of the California Ocean Protection Council and the boards of the coastal air pollution control districts that run the program, as they review its first statewide season.
+
 ## Introduction
 
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
@@ -63,15 +74,6 @@ Two groups that both support the program disagree on whether asking is enough:
 |------------------------------------|------------------------------------|
 | Cooperation stayed under 50% every year from 2010 to 2019. | Voluntary programs "are effective." |
 | Whales likely need 80–95% of ships to slow down, so the authors say mandatory limits should be considered. Their data stops in 2019. | The Pacific Merchant Shipping Association points to record participation by companies enrolled in the program. Its figures cover only those companies. |
-
-::: {.callout-note title="Research Question"}
-[In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.fs-5 .fw-semibold}
-
-- Did any slowing happen year-round, or only in season?
-- Do the largest ships, over 300 meters, slow down too?
-:::
-
-My intended audience is staff of the California Ocean Protection Council and the boards of the coastal air pollution control districts that run the program, as they review its first statewide season.
 
 ## Methodology
 
