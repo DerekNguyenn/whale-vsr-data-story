@@ -62,11 +62,15 @@ knitr::include_graphics("images/whale-ship.jpg")
 | **57 stranded whales found with ship-strike injuries from 2007 to 2019. Most struck whales sink, so this is an undercount (Morten et al., 2022)** |
 | **55% of ship passages drew any reaction from tracked blue whales, and none moved sideways out of the way (McKenna et al., 2015)** |
 
-Due to the maneuverability (or lack thereof) of both whales and ships, neither can reliably get out of the way. A loaded cargo ship is more like a freight train than a car. It can't swerve or stop for a whale it spots. Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill. As such, **speed** is the primary controlling factor.
+- **Neither side can get out of the way:** A loaded cargo ship handles like a freight train, not a car. It can't swerve or stop for a whale it spots.
+- **Speed decides whether a strike kills:** Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill (Garrison et al., 2025).
+- Whale deaths can't be counted directly, but ship speeds can.
 
 ## Voluntary Speed Reduction
 
-Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph, roughly the pace of a casual bike ride)** in whale zones off California during whale season. In 2026, the program expanded statewide, from the Oregon border to the Mexico border, with a record 60 shipping lines enrolled (Protecting Blue Whales and Blue Skies, 2026).
+- **The request:** Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph, roughly the pace of a casual bike ride)** in whale zones off California during whale season.
+- **It's voluntary:** The 10-knot limit is a request, not a law.
+- **Now statewide:** In 2026, the program expanded from the Oregon border to the Mexico border, with a record 60 shipping lines enrolled (Protecting Blue Whales and Blue Skies, 2026).
 
 Two groups that both support the program disagree on whether asking is enough:
 
