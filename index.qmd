@@ -171,10 +171,10 @@ map_plot <- ggplot(map_points,
                          "Date: ", date,
                          "<br>Speed: ", sog, " knots (", round(sog * 1.151, 1), " mph)",
                          "<br>Ship length: ", length, " m"))) +
-  geom_point(size = 0.6, alpha = 0.5) +
+  geom_point(size = 0.8, alpha = 0.6) +
   facet_grid(season ~ year) +
   scale_color_manual(values = c("10 knots or less" = in_color,
-                                "Faster than 10 knots" = "#A39377")) +
+                                "Faster than 10 knots" = "#C4C4C4")) +
   # Show coordinates as compass directions (e.g. 120.2°W) instead of negative numbers
   scale_x_continuous(breaks = c(-120.2, -119.8),
                      labels = \(x) paste0(abs(x), "\u00b0W")) +
