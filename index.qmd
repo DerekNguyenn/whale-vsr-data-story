@@ -3,7 +3,7 @@ title: "Slowing for Whales"
 subtitle: "Data story draft"
 author: "Derek Nguyen"
 execute:
-  echo: false
+  echo: true
   warning: false
   message: false
 editor:
@@ -51,6 +51,7 @@ My intended audience is staff of the California Ocean Protection Council and the
 Every summer and fall, endangered whale species such as the blue, fin, and humpback feed off California, in the same waters that cargo ships cross on their way to the ports of Los Angeles, Long Beach, and San Francisco. Ship strikes are one of the leading human causes of death for these whales.
 
 ```{r}
+#| echo: false
 #| fig-cap: "A blue whale lifts its tail to dive as a car carrier passes behind it off the California coast. Photo: John Calambokidis/Cascadia Research Collective."
 #| fig-alt: "The tail of a diving blue whale above the water, with a large blue-and-white car carrier ship on the horizon behind it."
 knitr::include_graphics("images/whale-ship.jpg")
@@ -94,18 +95,26 @@ Large ships carry a tracking beacon called **AIS** that broadcasts their positio
 - **Large ships only:** cargo ships, tankers and cruise ships longer than 108 meters.
 - **301 trips:** a trip is one ship's pass through the lanes on one day. It counts as **slow** if its average speed was 10 knots or less.
 
+```{r}
+#| eval: false
+#| code-summary: "Show data prep code (build_channel_csv.R)"
+#| file: build_channel_csv.R
+```
+
 ### Study area
 
 The [Whale Atlas](https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1) maps whale protection zones around the world, including California's vessel speed reduction zones. This story covers the Santa Barbara Channel shipping lanes from just east of Point Conception to off Carpinteria, between the mainland and the northern Channel Islands.
 
 ::: {layout-ncol="2"}
 ```{r}
+#| echo: false
 #| fig-cap: "The Santa Barbara Channel shipping lanes (teal) run past the northern Channel Islands. The gray area is a whale protection zone. The yellow outline marks the stretch of lanes used in this story."
 #| fig-alt: "Whale Atlas map of the Santa Barbara Channel showing two shipping lanes running from Point Conception southeast past Ventura, north of the Channel Islands."
 knitr::include_graphics("images/study-area-full-lanes.png")
 ```
 
 ```{r}
+#| echo: false
 #| fig-cap: "The study area up close: the two one-way lanes between the mainland (Isla Vista to Carpinteria) and San Miguel, Santa Rosa and Santa Cruz islands."
 #| fig-alt: "Zoomed-in Whale Atlas map of the two parallel shipping lanes in the Santa Barbara Channel, with Santa Barbara on the coast above and three Channel Islands below."
 knitr::include_graphics("images/study-area-zoom.png")
@@ -115,6 +124,7 @@ knitr::include_graphics("images/study-area-zoom.png")
 Both maps are screenshots of the [interactive Whale Atlas](https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1) below. Zoom in on the channel and click any zone to see its season and speed request. For a better viewing experience, it is **highly recommended** to open the map in a separate window.
 
 ```{r}
+#| echo: false
 knitr::include_url("https://experience.arcgis.com/experience/32bfb62f57a542c2b2e79dca732e78a1", height = "500px")
 ```
 
