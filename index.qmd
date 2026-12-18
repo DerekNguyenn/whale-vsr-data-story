@@ -66,6 +66,10 @@ knitr::include_graphics("images/whale-ship.jpg")
 - **Speed decides whether a strike kills:** Like a car hitting a pedestrian, the faster a ship is going, the more likely a strike is to kill (Garrison et al., 2025).
 - Whale deaths can't be counted directly, but ship speeds can.
 
+::: {.callout-important title="Speed only, not whale strikes"}
+This story measures how often ships slowed down, not whether fewer whales were struck. Slower ships are less likely to kill a whale they hit (Garrison et al., 2025), but this data **can't** show that the slowing seen here prevented any strikes. Speed reduction is also only one of several ways to protect whales, alongside measures like moving shipping lanes.
+:::
+
 ## Voluntary Speed Reduction
 
 - **The request:** Since 2007, the National Oceanic and Atmospheric Administration (NOAA) has asked ships of 300 gross tons or more to slow to **10 knots (about 11.5 mph, roughly the pace of a casual bike ride)** in whale zones off California during whale season.
@@ -331,8 +335,6 @@ The slowing lines up with the season, but the current data can't say *why* coope
 - **One channel, not the entire coast**: About 20% of Los Angeles and Long Beach traffic takes a route south of the Channel Islands that the study area misses (Morten et al., 2022), and the 2026 statewide zone is far larger.
 
 - **Ships, not whales:** AIS shows how ships move, not how many whales are struck. Whale strike and sighting records weren't publicly available, so this story measures how many ships slowed, not whether fewer whales were hit.
-
-- **Speed only:** Speed reduction is one of several ways to protect whales, alongside measures like moving shipping lanes. This story only looks at whether ships slow down.
 
 ## Takeaway
 
