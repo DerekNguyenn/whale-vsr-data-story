@@ -1,6 +1,5 @@
 ---
 title: "Slowing for Whales"
-subtitle: "Data story draft"
 author: "Derek Nguyen"
 execute:
   echo: true
@@ -26,14 +25,6 @@ custom_theme <- theme_minimal() +
   theme(plot.background = element_rect(fill = "white", color = NA),
         panel.background = element_rect(fill = "white", color = NA))
 ```
-
-::: callout-note
-**Note for Dr. Lisinker**
-
-GitHub repository commit history: <https://github.com/DerekNguyenn/whale-vsr-data-story/commits/main/>
-
-I will be working off a separate branch (<https://github.com/DerekNguyenn/whale-vsr-data-story/tree/dev>) after tonight (December 3rd), so the main branch remains a snapshot of my on-time submission. Please grade the main branch. Thank you!
-:::
 
 ::: {.callout-note title="Research Question"}
 [In the Santa Barbara Channel, do large ships slow to 10 knots during whale season more often than the rest of the year, and has that changed since 2019?]{.fs-5 .fw-semibold}
