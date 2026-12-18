@@ -332,6 +332,8 @@ The slowing lines up with the season, but the current data can't say *why* coope
 
 - **Ships, not whales:** AIS shows how ships move, not how many whales are struck. Whale strike and sighting records weren't publicly available, so this story measures how many ships slowed, not whether fewer whales were hit.
 
+- **Speed only:** Speed reduction is one of several ways to protect whales, alongside measures like moving shipping lanes. This story only looks at whether ships slow down.
+
 ## Takeaway
 
 :::: {.callout-note appearance="simple"}
